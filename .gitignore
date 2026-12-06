@@ -1,0 +1,6 @@
+config.env
+.env
+*.pem
+*.key
+*.log
+*.state
